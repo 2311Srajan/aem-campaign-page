@@ -1,0 +1,42 @@
+.offer-container .offer-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.offer {
+  display: grid;
+  gap: 16px;
+  padding: 48px 24px;
+  background-color: #0f3d3e;
+  color: white;
+}
+
+.offer h1 {
+  margin-top: 0;
+  max-width: 16ch;
+}
+
+.offer .offer-content p {
+  max-width: 48ch;
+}
+
+.offer a.button.primary:any-link {
+  border-color: #ffd166;
+  background-color: #ffd166;
+  color: #131313;
+}
+
+.offer .offer-badge {
+  place-self: start;
+  margin: 0;
+  border: 2px solid #ffd166;
+  padding: 8px 16px;
+  font-weight: 700;
+}
+
+@media (width >= 900px) {
+  .offer {
+    grid-template-columns: 1fr auto;
+    padding: 72px max(32px, calc((100% - 1136px) / 2));
+  }
+}
